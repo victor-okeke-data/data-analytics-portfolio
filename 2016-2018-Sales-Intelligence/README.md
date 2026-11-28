@@ -1,6 +1,6 @@
 # 2016–2018 Multi-Year Sales Intelligence Dashboard
 
-![Executive Dashboard](dashboard.png)
+![Executive Dashboard](Sales_Dashboard.png)
 
 An automated, end-to-end Business Intelligence pipeline built in **Microsoft Excel** and **Power Query** analyzing **9,402 multi-currency sales transactions** across 2016–2018.
 
@@ -27,7 +27,7 @@ An automated, end-to-end Business Intelligence pipeline built in **Microsoft Exc
 ## Technical Architecture & Engineering
 
 ### 1. Automated Power Query ETL Pipeline
-![Power Query Applied Steps](power_query.png)
+![Power Query Applied Steps](ConsolidatedSales_PowerQuery.png)
 
 Rather than relying on manual copy-pasting across annual spreadsheets, three raw tables (`Sales 2016`, `Sales 2017`, `Sales 2018`) were ingested and transformed via **Power Query**:
 * **Text Standardization:** Applied `Text.Trim`, `Text.Clean`, `Text.Proper`, and `Text.Upper` to eliminate mixed casing and trailing spaces (e.g., `wHoLeSaLE ` → `Wholesale`) that fragment PivotTable groupings.
@@ -36,7 +36,7 @@ Rather than relying on manual copy-pasting across annual spreadsheets, three raw
 * **Stress-Tested Automation:** Validated one-click `Data → Refresh All` propagation by injecting and removing test records inside structured Excel Table boundaries.
 
 ### 2. Pareto 80/20 & Product Performance Index
-![Pareto Analysis and Product Performance Index](pareto_index.png)
+![Pareto Analysis and Product Performance Index](Analytics%20Pareto%20&%20Product%20Performance%20Index.png)
 
 To evaluate SKU value beyond raw sales volume alone, I engineered a composite **Product Performance Index (0–100 scale)** inside the `Analytics` calculation layer:
 * **Formula Logic:** Combines normalized **Revenue Share (60% weight)** and normalized **Gross Margin % (40% weight)**.
